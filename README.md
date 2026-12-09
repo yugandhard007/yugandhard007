@@ -82,4 +82,4 @@
 **MLOps & cloud:** AWS (Lambda, ECS Fargate, API Gateway, CloudFormation, Terraform) · GCP (GKE, Cloud Run, Vertex AI) · Docker · GitHub Actions · FastAPI
 
 ---
-<p align="center"><i>Open to AI/ML Engineer and Applied Scientist roles. The quickest way to reach me is <a href="https://calendly.com/yugandhar-dhande-ds">a 30-minute call</a>, email or LinkedIn.</i></p>
+<p align="center"><i>Open to AI/ML Engineer and Applied Scientist roles. The quickest way to reach me is <a href="https://calendly.com/yugandhar-dhande-ds">a short call</a>, email or LinkedIn.</i></p>
