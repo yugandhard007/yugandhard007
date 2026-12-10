@@ -1011,23 +1011,38 @@
   {
     "slug": "co2-emission",
     "title": "CO2 Emissions by Vehicle Design",
-    "subtitle": "Design-only model and a confounded claim, corrected",
+    "subtitle": "Design-only emissions model, tested on unseen car models",
     "category": "ds",
     "featured": false,
-    "tagline": "Models CO2 emissions from vehicle design only, and tests the popular 'CVT saves 80 g/km' claim against vehicle size, which explains most of it.",
+    "tagline": "Predicts a car's CO2 emissions from design specs alone, validated on car models it never saw, and checks the 'CVT saves 80 g/km' claim against comparable cars.",
     "metrics": [
       {
-        "value": "80 g/km",
-        "label": "claimed CVT saving, mostly explained by vehicle size"
+        "value": "0.903",
+        "label": "R² on unseen car models (MAE 13.2 g/km)"
       },
       {
-        "value": "Re-run",
-        "label": "model metrics being re-validated"
+        "value": "0.929",
+        "label": "test R² (MAE 10.9 g/km)"
+      },
+      {
+        "value": "~35 g/km",
+        "label": "CVT saving vs comparable automatic (13%), not 80"
       }
     ],
-    "problem": "",
-    "approach": [],
-    "pipeline": [],
+    "problem": "Design teams need a CO2 estimate before a car exists, from specs alone, and the headline 'CVT saves 80 g/km' compares cars of very different sizes.",
+    "approach": [
+      "Built features only from design specs, and removed a target-derived feature that had leaked the answer.",
+      "Validated with splits grouped by Make + Model, so the score reflects car models the model never saw.",
+      "XGBoost with feature importance: an Engine Power Index explains about 63% of the model's decisions.",
+      "Compared CVT with automatic gearboxes on comparable cars: about 35 g/km (13%) lower, far below the naive 80 g/km."
+    ],
+    "pipeline": [
+      "Vehicle specs",
+      "Leak-free features",
+      "Grouped CV by model",
+      "XGBoost",
+      "Comparable-car CVT test"
+    ],
     "stack": [
       "XGBoost",
       "statsmodels",
