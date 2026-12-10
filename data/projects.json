@@ -362,7 +362,7 @@
     "repo": "https://github.com/yugandhard007/ecommerce-support-agents",
     "image": "",
     "video": "assets/video/ecommerce-support-agents.mp4",
-    "deck": "",
+    "deck": "assets/decks/ecommerce-support-agents.pdf",
     "cover": "",
     "poster": "assets/img/poster-ecommerce-support-agents.jpg",
     "video_label": "Walk-through of the findings"
@@ -464,7 +464,7 @@
     "repo": "https://github.com/yugandhard007/meeting-summary-agent",
     "image": "",
     "video": "assets/video/meeting-summary-agent.mp4",
-    "deck": "",
+    "deck": "assets/decks/meeting-summary-agent.pdf",
     "cover": "",
     "poster": "assets/img/poster-meeting-summary-agent.jpg",
     "video_label": "Demo recording of the running system"
@@ -514,7 +514,7 @@
     "repo": "https://github.com/yugandhard007/travel-planner-agent",
     "image": "assets/img/travel-explore.png",
     "video": "assets/video/travel-planner-agent.mp4",
-    "deck": "",
+    "deck": "assets/decks/travel-planner-agent.pdf",
     "cover": "",
     "poster": "assets/img/poster-travel-planner-agent.jpg",
     "video_label": "Demo recording of the running system"
@@ -564,7 +564,7 @@
     "repo": "https://github.com/yugandhard007/research-writer-multi-agent",
     "image": "",
     "video": "assets/video/research-writer-multi-agent.mp4",
-    "deck": "",
+    "deck": "assets/decks/research-writer-multi-agent.pdf",
     "cover": "",
     "poster": "assets/img/poster-research-writer-multi-agent.jpg",
     "video_label": "Demo recording of the running system"
@@ -666,7 +666,7 @@
     "repo": "https://github.com/yugandhard007/code-generation-agent",
     "image": "",
     "video": "assets/video/code-generation-agent.mp4",
-    "deck": "",
+    "deck": "assets/decks/code-generation-agent.pdf",
     "cover": "",
     "poster": "assets/img/poster-code-generation-agent.jpg",
     "video_label": "Demo recording of the running system"
@@ -764,7 +764,7 @@
     "repo": "https://github.com/yugandhard007/mini-coding-agent",
     "image": "",
     "video": "assets/video/mini-coding-agent.mp4",
-    "deck": "",
+    "deck": "assets/decks/mini-coding-agent.pdf",
     "cover": "",
     "poster": "assets/img/poster-mini-coding-agent.jpg",
     "video_label": "Demo recording of the running system"
@@ -813,7 +813,7 @@
     "repo": "https://github.com/yugandhard007/domain-specific-rag",
     "image": "",
     "video": "assets/video/domain-specific-rag.mp4",
-    "deck": "",
+    "deck": "assets/decks/domain-specific-rag.pdf",
     "cover": "",
     "poster": "assets/img/poster-domain-specific-rag.jpg",
     "video_label": "Walk-through of the findings"
@@ -1118,7 +1118,7 @@
     "repo": "https://github.com/yugandhard007/ecommerce-marketing-sales-analysis",
     "image": "assets/img/ecom-cohort.png",
     "video": "assets/video/ecommerce-marketing-sales-analysis.mp4",
-    "deck": "",
+    "deck": "assets/decks/ecommerce-marketing-sales-analysis.pdf",
     "cover": "",
     "poster": "assets/img/poster-ecommerce-marketing-sales-analysis.jpg",
     "video_label": "Walk-through of the findings"
