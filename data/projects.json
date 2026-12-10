@@ -311,7 +311,7 @@
     "repo": "https://github.com/yugandhard007/finance-research-agent",
     "image": "",
     "video": "assets/video/finance-research-agent.mp4",
-    "deck": "",
+    "deck": "assets/decks/finance-research-agent.pdf",
     "cover": "",
     "poster": "assets/img/poster-finance-research-agent.jpg",
     "video_label": "Demo recording of the running system"
