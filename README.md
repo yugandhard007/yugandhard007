@@ -74,8 +74,11 @@
 ### Tech stack
 
 **Agents & LLMs:** LangGraph · Strands Agents · MCP · A2A · OpenAI / Claude APIs · AWS Bedrock & AgentCore · RAG (Milvus, ChromaDB, hybrid BM25 + dense) · LLM-as-judge evals · OpenTelemetry · guardrails
+
 **Computer vision:** YOLOv8 / YOLO11 · Faster / Mask R-CNN · DETR · ByteTrack · U-Net · OpenCV · ONNX / TensorRT
+
 **ML & deep learning:** PyTorch · TensorFlow / Keras · Transformers · scikit-learn · LightGBM · XGBoost · Optuna · statsmodels · pandas · SQL
+
 **MLOps & cloud:** AWS (Lambda, ECS Fargate, API Gateway, CloudFormation, Terraform) · GCP (GKE, Cloud Run, Vertex AI) · Docker · GitHub Actions · FastAPI
 
 ---
