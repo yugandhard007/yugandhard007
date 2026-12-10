@@ -7,8 +7,7 @@
 </p>
 
 <p align="center">
-  <!-- PORTFOLIO: replace the href below with the portfolio site URL once it is live, then remove this comment -->
-  <a href="https://github.com/yugandhard007"><img src="https://img.shields.io/badge/Portfolio-coming_soon-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://yugandhard007.github.io/"><img src="https://img.shields.io/badge/Portfolio-yugandhard007.github.io-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
   <a href="https://calendly.com/yugandhar-dhande-ds"><img src="https://img.shields.io/badge/Book_a_call-006BFF?style=for-the-badge&logo=calendly&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/yugandhar-dhande/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:yugandhar.dhande.ds@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
