@@ -49,7 +49,7 @@
     "repo": "https://github.com/yugandhard007/claimsense-insurance-claims-agent",
     "image": "",
     "video": "assets/video/claimsense-insurance-claims-agent.mp4",
-    "deck": "",
+    "deck": "assets/decks/claimsense-insurance-claims-agent.pdf",
     "cover": "",
     "poster": "assets/img/poster-claimsense-insurance-claims-agent.jpg",
     "video_label": "Demo recording of the running system"
