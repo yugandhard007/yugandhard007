@@ -373,25 +373,26 @@
     "subtitle": "Test-driven agent that fixes failing tests on its own",
     "category": "agents",
     "featured": true,
-    "tagline": "Reproduces the failure, localises suspect files, patches and re-runs tests until they pass. A fix is accepted only when the test command really passes, scored against hidden tests.",
+    "tagline": "Reproduces the failure, localises suspect files, patches and re-runs tests until they pass. Scored on a 32-task benchmark with hidden tests, including misleading tracebacks, multi-bug and issue-only tasks.",
     "metrics": [
       {
-        "value": "20/20",
-        "label": "seeded bugs solved on hidden tests"
+        "value": "32/32",
+        "label": "hidden-test benchmark solved (Claude Sonnet)"
+      },
+      {
+        "value": "31/32",
+        "label": "same benchmark on the smaller Haiku model"
       },
       {
         "value": "18/20",
-        "label": "buggy file ranked first by the localiser"
-      },
-      {
-        "value": "65",
-        "label": "unit tests in CI"
+        "label": "buggy file ranked first by the localiser (original 20 seeded bugs)"
       }
     ],
     "problem": "Crash-driven 'self-healing' agents reward hiding errors in try/except and can't see silent bugs that return the wrong value.",
     "approach": [
       "Sandboxed workspace, tests read-only, exact unique-match edits.",
-      "Localiser ranks suspects from traceback frames and test imports (buggy file top-1 in 18/20).",
+      "Localiser ranks suspects from traceback frames and test imports (buggy file top-1 in 18 of the original 20 bugs).",
+      "32-task benchmark with hidden tests: misleading tracebacks, several bugs at once, and tasks given only as an issue description.",
       "Oracle replay proves every task is solvable; ablations on localisation and bug reports."
     ],
     "pipeline": [
@@ -473,7 +474,7 @@
     "slug": "travel-planner-agent",
     "title": "Travel Planner Agent",
     "subtitle": "Tool-calling trip planner with hybrid RAG, memory and an MCP server",
-    "category": "rag",
+    "category": "agents",
     "featured": false,
     "tagline": "Recommends Indian destinations by month, interests and budget, prices the trip, cites guide sections and remembers each user's preferences. The same tools are served over MCP.",
     "metrics": [
@@ -875,16 +876,12 @@
     "tagline": "YOLOv8 detection with ByteTrack tracking and line-crossing counts on traffic video, compared against a DETR pipeline.",
     "metrics": [
       {
-        "value": "YOLOv8",
-        "label": "+ ByteTrack tracking"
+        "value": "4",
+        "label": "vehicle classes counted once each (car, motorbike, bus, truck)"
       },
       {
-        "value": "DETR",
-        "label": "compared"
-      },
-      {
-        "value": "Video",
-        "label": "real traffic footage"
+        "value": "4",
+        "label": "trackers compared before choosing ByteTrack"
       }
     ],
     "problem": "Counting vehicles needs stable IDs across frames, or the same car is counted twice.",
@@ -915,23 +912,43 @@
   {
     "slug": "action-recognition",
     "title": "Video Action Recognition",
-    "subtitle": "UCF101 with key-frame selection and ConvLSTM + attention",
+    "subtitle": "UCF101, 21 action classes, tested on unseen videos",
     "category": "cv",
     "featured": false,
-    "tagline": "Histogram-based key-frame selection plus ConvLSTM and attention on EfficientNet features.",
+    "tagline": "Adaptive key-frame selection plus EfficientNetV2-L features, attention and a bidirectional LSTM, evaluated on the official group-disjoint UCF101 test split.",
     "metrics": [
       {
-        "value": "0.88",
-        "label": "validation accuracy (10 classes)"
+        "value": "0.879",
+        "label": "test accuracy, 21 classes, unseen test videos"
+      },
+      {
+        "value": "0.47 → 0.84",
+        "label": "from-scratch model to pretrained features"
+      },
+      {
+        "value": "4 of 5",
+        "label": "backbones where histogram frame selection was best"
       }
     ],
-    "problem": "",
-    "approach": [],
-    "pipeline": [],
+    "problem": "Recognising human actions in video needs a few informative frames, not all of them, and an honest test on videos the model has never seen.",
+    "approach": [
+      "32 UCF101 categories grouped into 21 action classes; tested on the official split (testlist01), so test groups never appear in training.",
+      "Adaptive histogram-difference frame selection, best for 4 of 5 backbones by 1–2 points.",
+      "Pretrained CNN features lift accuracy from 0.47 (from scratch) to 0.84; EfficientNetV2-L + attention + BiLSTM reaches 0.879.",
+      "Joint project with Suraj Kumar Sahoo, guided by Dr. Mrinal Kanti Das."
+    ],
+    "pipeline": [
+      "Video",
+      "Key-frame selection",
+      "EfficientNetV2-L features",
+      "Attention",
+      "BiLSTM",
+      "21-class label"
+    ],
     "stack": [
       "TensorFlow",
-      "EfficientNet",
-      "ConvLSTM"
+      "EfficientNetV2",
+      "BiLSTM"
     ],
     "repo": "https://github.com/yugandhard007/video-action-recognition",
     "image": "",
@@ -950,12 +967,12 @@
     "tagline": "Cranium ultrasound landmark regression and DUCKNet/U-Net segmentation; blood-cell detection comparing Faster R-CNN and YOLOv3.",
     "metrics": [
       {
-        "value": "U-Net",
-        "label": "DUCKNet segmentation"
+        "value": "2",
+        "label": "tasks: landmark detection + cranium segmentation"
       },
       {
-        "value": "Faster R-CNN",
-        "label": "vs YOLOv3"
+        "value": "2",
+        "label": "segmentation models compared (DUCKNet, U-Net)"
       }
     ],
     "problem": "",
