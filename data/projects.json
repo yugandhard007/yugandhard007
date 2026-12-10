@@ -716,7 +716,7 @@
     "repo": "https://github.com/yugandhard007/image-generation-agent",
     "image": "",
     "video": "assets/video/image-generation-agent.mp4",
-    "deck": "",
+    "deck": "assets/decks/image-generation-agent.pdf",
     "cover": "",
     "poster": "assets/img/poster-image-generation-agent.jpg",
     "video_label": "Walk-through of the findings"
@@ -861,7 +861,7 @@
     "repo": "https://github.com/yugandhard007/sql-query-env",
     "image": "",
     "video": "assets/video/sql-query-env.mp4",
-    "deck": "",
+    "deck": "assets/decks/sql-query-env.pdf",
     "cover": "",
     "poster": "assets/img/poster-sql-query-env.jpg",
     "video_label": "Demo recording of the running system"
@@ -907,7 +907,7 @@
     "repo": "https://github.com/yugandhard007/vehicle-counting-tracking-cv",
     "image": "assets/img/vehicle-counting.jpg",
     "video": "assets/video/vehicle-counting-tracking-cv.mp4",
-    "deck": "",
+    "deck": "assets/decks/vehicle-counting-tracking-cv.pdf",
     "cover": "assets/img/vehicle-counting.jpg",
     "poster": "assets/img/poster-vehicle-counting-tracking-cv.jpg",
     "video_label": "Demo recording of the running system"
@@ -936,7 +936,7 @@
     "repo": "https://github.com/yugandhard007/video-action-recognition",
     "image": "",
     "video": "assets/video/video-action-recognition.mp4",
-    "deck": "",
+    "deck": "assets/decks/video-action-recognition.pdf",
     "cover": "",
     "poster": "assets/img/poster-video-action-recognition.jpg",
     "video_label": "Walk-through of the findings"
@@ -970,7 +970,7 @@
     "repo": "https://github.com/yugandhard007/ultrasound-landmark-segmentation",
     "image": "",
     "video": "assets/video/ultrasound-landmark-segmentation.mp4",
-    "deck": "",
+    "deck": "assets/decks/ultrasound-landmark-segmentation.pdf",
     "cover": "",
     "poster": "assets/img/poster-ultrasound-landmark-segmentation.jpg",
     "video_label": "Walk-through of the findings"
@@ -1150,7 +1150,7 @@
     "repo": "https://github.com/yugandhard007/ipl-match-analytics",
     "image": "assets/img/ipl-toss.png",
     "video": "assets/video/ipl-match-analytics.mp4",
-    "deck": "",
+    "deck": "assets/decks/ipl-match-analytics.pdf",
     "cover": "",
     "poster": "assets/img/poster-ipl-match-analytics.jpg",
     "video_label": "Walk-through of the findings"
