@@ -1050,7 +1050,7 @@
     ],
     "repo": "https://github.com/yugandhard007/co2-emission-analysis",
     "image": "assets/img/co2-leaderboard.png",
-    "deck": "",
+    "deck": "assets/decks/co2-emission-analysis.pdf",
     "cover": "",
     "hide_repo": true,
     "video": "assets/video/co2-emission-analysis.mp4",
