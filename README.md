@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Pune,_India-555?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </p>
 
-[View my résumé (PDF)](https://yugandhard007.github.io/assets/Yugandhar-Dhande-Resume.pdf) · [Explore all projects](https://yugandhard007.github.io/#projects)
+[Explore all projects](https://yugandhard007.github.io/#projects)
 
 ### Selected engineering work
 
