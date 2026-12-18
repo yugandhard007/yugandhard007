@@ -22,7 +22,7 @@
 |---|---|
 | [LLM Evals Toolkit](https://github.com/yugandhard007/llm-evals-toolkit) | I caught four invalid refund calls in a simulated support agent. After the fix, tool-use checks went from 75% to 100% across 24 cases. The quality gate still blocked release. [See why](https://yugandhard007.github.io/projects/llm-evals-toolkit.html) |
 | [Licence plate blurring](https://github.com/yugandhard007/license-plate-privacy-blurring) | A missed plate exposes information. I lowered the confidence threshold to 0.10 to reach about 94% recall, accepting some extra blur. [See the trade-off](https://yugandhard007.github.io/projects/license-plate-blurring.html) |
-| [Sales Report Auditor](https://yugandhard007.github.io/#product) | I shipped a CSV and SQL reporting skill on Agensi. On UCI Online Retail, requiring a customer ID excluded 22.53% of November 2011 net sales. [Try the comparison](https://yugandhard007.github.io/) · [Sample PDF](https://yugandhard007.github.io/assets/sales-audit-report.pdf) |
+| [Sales Report Auditor](https://yugandhard007.github.io/#product) | I adapted the feedback loop from [SQL Query Environment](https://github.com/yugandhard007/sql-query-env) for a [reporting skill on Agensi](https://www.agensi.io/skills/sales-report-auditor-for-csv-and-sql). On UCI Online Retail, requiring a customer ID excluded 22.53% of November 2011 net sales. [Try the comparison](https://yugandhard007.github.io/) · [Sample PDF](https://yugandhard007.github.io/assets/sales-audit-report.pdf) |
 | [AI Tutor](https://github.com/yugandhard007/ai-tutor-rag-app) | On 57 in-scope questions, the agent answered 91% correctly versus 78% for one-shot retrieval. [Evaluation](https://yugandhard007.github.io/projects/ai-tutor-rag.html) |
 | [Bug-fixing agent](https://github.com/yugandhard007/bug-fixing-agent) | Claude Sonnet solved 20 core and 12 harder synthetic Python tasks against hidden tests. [Benchmark](https://yugandhard007.github.io/projects/bug-fixing-agent.html) |
 | [Inventory planning on AWS](https://github.com/yugandhard007/inventory-agent-aws) | In a 365-day simulation with 40 synthetic products, the policy held 78% less inventory by value and filled 99.7% of demand versus 99.6% for the baseline. [Back-test](https://yugandhard007.github.io/projects/inventory-agent-aws.html) |
@@ -30,9 +30,13 @@
 ### Background
 
 - **M.Tech in Data Science, IIT Palakkad.**
-- **Previously:** a freelance agentic-AI engineer (Mindrift / Toloka), designing and evaluating multi-step tool-use agent trajectories used to train and evaluate LLMs. Before that, an Assistant Professor teaching ML, deep learning and computer vision, who won a ₹1 lakh research grant for an AI project.
+- At Mindrift (Toloka), I designed and evaluated examples of how AI agents use tools across multiple steps.
+- As an Assistant Professor, I taught machine learning, deep learning and computer vision, and won a ₹1 lakh AI research grant.
 
-### More agentic AI work
+### More projects and tools
+
+<details>
+<summary><b>AI agents, guardrails and retrieval</b></summary>
 
 | Project | In one line |
 |---|---|
@@ -44,6 +48,8 @@
 | [Research → write → verify writer](https://github.com/yugandhard007/research-writer-multi-agent) · [minicoder](https://github.com/yugandhard007/mini-coding-agent) | Three MCP agents with a claim verifier · a compact coding agent with a 20-task hidden-test benchmark |
 | [Code generation agent](https://github.com/yugandhard007/code-generation-agent) · [Image generation agent](https://github.com/yugandhard007/image-generation-agent) | Serverless self-checking loops on AWS Bedrock: write, test and repair code; generate, critique and revise images |
 | [Domain-specific RAG](https://github.com/yugandhard007/domain-specific-rag) · [SQL query environment](https://github.com/yugandhard007/sql-query-env) | Milvus RAG with refusal guardrails (MRR 0.80, hallucination 0.00) · RL environment for text-to-SQL agents, live on Hugging Face Spaces |
+
+</details>
 
 <details>
 <summary><b>Computer vision</b></summary>
@@ -69,7 +75,8 @@
 | [Company bankruptcy prediction](https://github.com/yugandhard007/company-bankruptcy-prediction) | Imbalanced classification with a Flask app (joint work with Ninad) |
 </details>
 
-### Tech stack
+<details>
+<summary><b>Tech stack</b></summary>
 
 **Agents & LLMs:** LangGraph · Strands Agents · MCP · A2A · OpenAI / Claude APIs · AWS Bedrock & AgentCore · RAG (Milvus, ChromaDB, hybrid BM25 + dense) · LLM-as-judge evals · OpenTelemetry · guardrails
 
@@ -78,6 +85,8 @@
 **ML & deep learning:** PyTorch · TensorFlow / Keras · Transformers · scikit-learn · LightGBM · XGBoost · Optuna · statsmodels · pandas · SQL
 
 **MLOps & cloud:** AWS (Lambda, ECS Fargate, API Gateway, CloudFormation, Terraform) · GCP (GKE, Cloud Run, Vertex AI) · Docker · GitHub Actions · FastAPI
+
+</details>
 
 ---
 <p align="center"><i>Open to AI/ML Engineer and Applied Scientist roles. The quickest way to reach me is <a href="https://calendly.com/yugandhar-dhande-ds">a short call</a>, email or LinkedIn.</i></p>
