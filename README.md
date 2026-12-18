@@ -1,9 +1,9 @@
 <h1 align="center">Yugandhar Dhande</h1>
-<h3 align="center">AI / ML Engineer · Agentic AI · Computer Vision · Applied ML</h3>
+<h3 align="center">Founding AI/ML Engineer at OWNE Intelligence · Computer Vision & OCR · AI Agent Evaluation</h3>
 
 <p align="center">
-  I build AI systems that hold up outside the notebook: agents with guardrails and evals,<br/>
-  vision models that run on small hardware, and ML whose numbers survive a leakage check.
+  I build detection and OCR systems on Google Cloud and lead a team of interns.<br/>
+  In my open-source projects, I test what happens when an agent issues a bad refund, misses a source or writes the wrong query.
 </p>
 
 <p align="center">
@@ -14,24 +14,23 @@
   <img src="https://img.shields.io/badge/Pune,_India-555?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </p>
 
----
+[View my résumé (PDF)](https://yugandhard007.github.io/assets/Yugandhar-Dhande-Resume.pdf) · [Explore all projects](https://yugandhard007.github.io/#projects)
 
-### About
+### Selected engineering work
 
-- **Founding Engineer (AI/ML) at OWNE Intelligence FZCO**, building production computer-vision and AI systems from data to deployment.
+| Project | What I tested |
+|---|---|
+| [LLM Evals Toolkit](https://github.com/yugandhard007/llm-evals-toolkit) | I caught four invalid refund calls in a simulated support agent. After the fix, tool-use checks went from 75% to 100% across 24 cases. The quality gate still blocked release. [See why](https://yugandhard007.github.io/projects/llm-evals-toolkit.html) |
+| [Licence plate blurring](https://github.com/yugandhard007/license-plate-privacy-blurring) | A missed plate exposes information. I lowered the confidence threshold to 0.10 to reach about 94% recall, accepting some extra blur. [See the trade-off](https://yugandhard007.github.io/projects/license-plate-blurring.html) |
+| [Sales Report Auditor](https://yugandhard007.github.io/#product) | I shipped a CSV and SQL reporting skill on Agensi. On UCI Online Retail, requiring a customer ID excluded 22.53% of November 2011 net sales. [Try the comparison](https://yugandhard007.github.io/) · [Sample PDF](https://yugandhard007.github.io/assets/sales-audit-report.pdf) |
+| [AI Tutor](https://github.com/yugandhard007/ai-tutor-rag-app) | On 57 in-scope questions, the agent answered 91% correctly versus 78% for one-shot retrieval. [Evaluation](https://yugandhard007.github.io/projects/ai-tutor-rag.html) |
+| [Bug-fixing agent](https://github.com/yugandhard007/bug-fixing-agent) | Claude Sonnet solved 20 core and 12 harder synthetic Python tasks against hidden tests. [Benchmark](https://yugandhard007.github.io/projects/bug-fixing-agent.html) |
+| [Inventory planning on AWS](https://github.com/yugandhard007/inventory-agent-aws) | In a 365-day simulation with 40 synthetic products, the policy held 78% less inventory by value and filled 99.7% of demand versus 99.6% for the baseline. [Back-test](https://yugandhard007.github.io/projects/inventory-agent-aws.html) |
+
+### Background
+
 - **M.Tech in Data Science, IIT Palakkad.**
 - **Previously:** a freelance agentic-AI engineer (Mindrift / Toloka), designing and evaluating multi-step tool-use agent trajectories used to train and evaluate LLMs. Before that, an Assistant Professor teaching ML, deep learning and computer vision, who won a ₹1 lakh research grant for an AI project.
-- **How I work:** every project here ships with a labelled test set, a baseline, and the numbers. Where a result was weaker than it first looked, the repo says so.
-
-### Featured projects
-
-| | Project | What it shows |
-|---|---|---|
-| 📏 | **[llm-evals-toolkit](https://github.com/yugandhard007/llm-evals-toolkit)** | Tests LLM agents the way software gets tested. Code scorers run first, then an LLM judge that is **itself calibrated against human labels** (TPR, TNR, Cohen's kappa). Pass rates come with bootstrap confidence intervals and paired significance tests, and a release gate runs in CI. |
-| 🎓 | **[AI tutor: agentic RAG](https://github.com/yugandhard007/ai-tutor-rag-app)** | Agent that decides when to search and what to read across the YOLO, Supervision and LangGraph docs, and cites its sources. On a 60-question labelled set it is **0.91 correct vs 0.78** for one-shot RAG. A benchmark of hybrid BM25 + dense retrieval reaches hit@6 0.91. |
-| 🛠️ | **[Bug-fixing agent](https://github.com/yugandhard007/bug-fixing-agent)** | Test-driven repair agent that reproduces, localises, patches and re-tests in a sandbox. It solves **20/20** seeded-bug tasks scored on hidden tests, with **0** overfit fixes, about 5 steps and 6.8k tokens per task. |
-| 📦 | **[Inventory planning agent on AWS](https://github.com/yugandhard007/inventory-agent-aws)** | Every number comes from tools (safety stock, reorder point, EOQ), not the model. It runs FastAPI + Gradio on ECS Fargate with CloudFormation and an OIDC deploy from GitHub Actions. A 365-day back-test gives the same fill rate (99.7%) with **78% less stock held**. |
-| 🚗 | **[License-plate privacy blurring](https://github.com/yugandhard007/license-plate-privacy-blurring)** | YOLOv8n plate detector with adaptive blur for anonymising street imagery, trained after a data audit removed 1,197 unlabelled images and 288 orphan labels. Test mAP@50 is **0.90**, at about 5.7 ms per image with 3.0M parameters. Trained weights are included. |
 
 ### More agentic AI work
 
